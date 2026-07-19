@@ -1,7 +1,8 @@
 ## As an aspiring engineer, I knew Scratch was not going to cut it.
-- Learned Python in eight weeks to better assist my goals:
+- Learned Python to start my coding journey and explore possibilities
+- With Python, I:
 - Created college tracker with sort and filter functions
-- Refactor GPA calculator into reusable function
+- Refactored GPA calculator into reusable function
 
 <!--
 **tanvisinha-exe/tanvisinha-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
