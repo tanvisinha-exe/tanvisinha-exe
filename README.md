@@ -1,4 +1,7 @@
-## Hi there 👋
+## As an aspiring engineer, I knew Scratch was not going to cut it.
+- Learned Python in eight weeks to better assist my goals:
+- Created college tracker with sort and filter functions
+- Refactor GPA calculator into reusable function
 
 <!--
 **tanvisinha-exe/tanvisinha-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
